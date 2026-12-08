@@ -148,3 +148,55 @@ Make is optional. Run `make` or `make help` to list these commands in the termin
 | `make format`       | Format tracked Python files             |
 | `make format-check` | Check formatting without changing files |
 | `make clean`        | Remove generated caches                 |
+
+---
+
+## Group Project Information
+
+This repository is maintained by Group 4 as part of the Software Construction and Development (SCD) assignment.
+
+The project focuses on refactoring the legacy Expense Report system to improve its internal design while preserving its original behavior.
+
+### Group Members
+
+| No. | Name | Roll Number |
+|---|---|---|
+| 1 | Tooba Zahid | SWEN241101044 |
+| 2 | Faiza Tehreem | SWEN241101018 |
+| 3 | Humaima Batool | SWEN241101002 |
+
+### Refactoring Objectives
+
+The main objectives of this project are:
+
+- Identify and improve code smells in the legacy code.
+- Reduce large class responsibilities.
+- Follow the Open/Closed Principle (OCP).
+- Separate mixed responsibilities.
+- Improve code readability and maintainability.
+- Preserve the original program behavior through testing.
+
+### Technologies Used
+
+- Python
+- Git
+- GitHub
+- Pytest
+- uv
+
+### Version Control Strategy
+
+Git and GitHub are used to manage the development process.
+
+- `main`: Stable and final project version.
+- `develop`: Integration branch for completed changes.
+- Feature branches: Used for individual refactoring tasks.
+- Pull Requests: Used to review and merge changes.
+
+### Changelog
+
+#### Version 1.0.0
+- Final refactoring changes.
+- Improved code structure and maintainability.
+- Added and verified tests.
+- Published final project release.
